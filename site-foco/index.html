@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foco Dedetizadora</title>
+<meta name="claude:search" content="Site institucional de uma dedetizadora brasileira, com topo ilustrado de técnico e van, escolha por praga, três pacotes de proteção, serviços especiais, garantia, perguntas frequentes e formulário de orçamento que monta uma mensagem de WhatsApp. Visual em verde-limão, verde-oliva e laranja, no estilo de sites de franquias de controle de pragas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday business site, confident and friendly, like a big pest-control franchise
+   IDEA the company's own van and uniform: lime on olive, a target reticle as the "O" of FOCO
+   PICTURE illustrated hero scene: technician with sprayer beside the branded van in front of a house
+   COLOUR lime #b8c21c (buttons), olive #5b5d48 (bands), orange #e4572e (labels), cream #f4f5e4, white
+   TYPE Inter Tight 700/800 display + Inter text
+   LAYOUT laptop: hero text left over dark scene, picture right; phone: stacked, sticky call/quote bar */
+:root{color-scheme:light;--bg:#fff;--ink:#16170f;--mut:#55574a;--lime:#b8c21c;--lime2:#a3ac12;--olive:#5b5d48;--olive2:#3f4131;--orange:#e4572e;--cream:#f4f5e4;--line:#d9dbc8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+.band{padding-block:clamp(48px,6vw,88px)}
+.eye{color:var(--orange);font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:14px;margin:0 0 10px}
+.center{text-align:center}
+.h2{font-size:clamp(28px,3.6vw,42px);max-width:22ch;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 30px;border-radius:999px;background:var(--lime);color:#16170f;font-weight:700;font-family:"Inter Tight",sans-serif;font-size:17px;text-decoration:none;border:0;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.12);transition:background .15s}
+.btn:hover{background:var(--lime2)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid var(--lime)}
+.btn.ghost:hover{background:rgba(184,194,28,.15)}
+/* top bar + nav */
+.top{background:var(--cream);font-size:14px}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;flex-wrap:wrap}
+.top .pin{display:flex;align-items:center;gap:8px}
+.chip{background:var(--lime);border-radius:999px;padding:4px 12px;font-weight:600;text-decoration:none}
+.top nav{display:flex;gap:20px}
+.top nav a{text-decoration:none;color:var(--mut)}
+.top b{color:var(--ink)}
+header.nav{position:sticky;top:0;z-index:20;background:var(--olive2);color:#fff}
+header.nav .wrap{display:flex;align-items:center;gap:24px;min-height:76px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;flex:none}
+.logo b{font:800 30px/1 "Inter Tight",sans-serif;letter-spacing:.02em}
+.logo small{display:block;font:600 11px/1 Inter;letter-spacing:.3em;color:var(--lime);margin-top:3px}
+.menu{display:flex;gap:26px;margin-left:auto;font-weight:600;font-family:"Inter Tight";font-size:17px}
+.menu a{text-decoration:none}
+.menu a:hover{color:var(--lime)}
+.nav .btn{flex:none}
+.burger{display:none;margin-left:auto;background:none;border:0;color:var(--lime);width:44px;height:44px;cursor:pointer}
+/* hero */
+.hero{background:radial-gradient(120% 90% at 80% 40%,#4a4c36 0%,#2c2e20 70%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:24px;padding-block:clamp(36px,5vw,64px)}
+.hero h1{font-size:clamp(40px,5.4vw,62px)}
+.rot{color:#fff;display:inline-block;min-width:6ch}
+.hero .sub{color:var(--lime);font:700 clamp(20px,2vw,24px)/1.2 "Inter Tight";margin:14px 0 16px}
+.hero p.lead{font-size:clamp(17px,1.5vw,19px);max-width:34em;color:#ecedde;margin:0 0 28px}
+.ctas{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ctas .or{font-weight:700;font-size:13px}
+.trust{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:28px;font-size:15px;color:#ecedde}
+.trust span{display:flex;align-items:center;gap:8px}
+.trust i{width:22px;height:22px;border-radius:50%;background:var(--lime);display:grid;place-items:center;color:#16170f;font-style:normal;font-weight:800;font-size:13px}
+.scene{width:100%;height:auto;display:block}
+/* pests */
+.pests{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:16px;margin:40px 0 32px}
+.pest{position:relative;aspect-ratio:1;border-radius:14px;overflow:hidden;text-decoration:none;color:#fff;background:linear-gradient(160deg,#6c6f52,#2f311f);box-shadow:0 8px 18px rgba(30,32,20,.25);transition:transform .2s}
+.pest:hover{transform:translateY(-4px)}
+.pest svg{position:absolute;inset:8% 12% 24%;width:76%;height:68%}
+.pest b{position:absolute;left:0;right:0;bottom:0;padding:22px 6px 10px;background:linear-gradient(transparent,rgba(0,0,0,.75));text-align:center;font:700 15px "Inter Tight"}
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.plan{border:1.5px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.plan .tag{display:flex;align-items:center;justify-content:center;gap:10px;padding:14px;font:700 16px "Inter Tight";letter-spacing:.14em;text-transform:uppercase;background:var(--cream);border-bottom:1.5px solid var(--line)}
+.plan:nth-child(2) .tag{background:#dfe39a}
+.plan:nth-child(3) .tag{background:var(--lime)}
+.plan .body{padding:28px 24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px;flex:1}
+.plan h3{font-size:clamp(24px,2.2vw,30px)}
+.dur{background:var(--cream);border-radius:999px;padding:5px 14px;font-size:15px}
+.plan .g{color:var(--orange);font:700 20px "Inter Tight"}
+.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.pills span{background:#f1f1ec;border-radius:999px;padding:3px 12px;font-size:15px;color:var(--mut)}
+.plan .more{margin-top:auto;padding-top:12px;font:700 18px "Inter Tight";color:var(--olive);text-decoration:none}
+.plan .more::after{content:" →";color:var(--lime2)}
+.note{text-align:center;margin-top:18px;color:var(--mut)}
+/* consult */
+.consult{margin-top:56px;background:linear-gradient(180deg,#eef0c8,#e3e79f);border-radius:28px 0 28px 0;padding:44px 20px;text-align:center}
+.consult .eye{color:var(--olive)}
+.consult h3{font-size:clamp(26px,3vw,36px);margin-bottom:22px}
+/* guarantee */
+.guar{background:var(--olive);color:#fff;border-radius:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden}
+.guar .txt{padding:clamp(28px,4vw,52px)}
+.guar .hd{display:flex;gap:20px;align-items:flex-start;border-bottom:1.5px solid var(--lime);padding-bottom:18px;margin-bottom:22px}
+.guar h2{font-size:clamp(28px,3.2vw,40px)}
+.guar .hd em{display:block;color:var(--lime);font:700 21px "Inter Tight";font-style:normal;margin-top:10px}
+.guar p{color:#ecedde;margin:0 0 26px}
+.guar .art{background:linear-gradient(160deg,#6f7257,#46482f);display:grid;place-items:center;padding:24px}
+/* specialty */
+.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.spec{border:1.5px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-rows:150px auto}
+.spec .pic{background:var(--cream);display:grid;place-items:center}
+.spec .in{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px}
+.spec .k{color:var(--orange);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.spec h3{font-size:22px}
+.spec p{margin:0;color:var(--mut)}
+.spec a{margin-top:8px;font:700 17px "Inter Tight";color:var(--olive);text-decoration:none}
+.spec a::after{content:" →";color:var(--lime2)}
+/* reviews */
+.rev{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);background:var(--cream)}
+.rev .l{background:var(--olive);color:#fff;padding:clamp(32px,4vw,56px)}
+.rev .l .eye{color:var(--lime)}
+.rev .l h2{font-size:clamp(30px,3.4vw,44px);margin-bottom:22px}
+.rev .l p{color:#ecedde;margin:0 0 24px}
+.rev .r{padding:clamp(32px,4vw,56px);display:grid;align-content:center;gap:18px}
+.stars{color:var(--orange);font-size:24px;letter-spacing:4px}
+.rev .r h3{font-size:clamp(22px,2.2vw,28px)}
+.rev .r ol{margin:0;padding-left:22px;color:var(--mut)}
+.rev .r li{margin-bottom:6px}
+/* faq */
+.faq{max-width:1060px;margin:36px auto 0;display:grid;gap:14px}
+.faq details{border:1.5px solid var(--line);border-radius:40px;padding:0 26px}
+.faq details[open]{border-radius:22px}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px;font:700 clamp(17px,1.6vw,20px)/1.3 "Inter Tight"}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:26px;height:26px;border-radius:50%;background:var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10l5 5 5-5' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") center/18px no-repeat;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(180deg)}
+.faq p{margin:0 0 22px;color:var(--mut);max-width:70ch}
+/* process */
+.proc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.proc .l{background:linear-gradient(160deg,#30331f,#1d1f12);color:#fff;padding:clamp(40px,6vw,88px) max(4vw,16px)}
+.proc .l .eye{color:#e2e86a}
+.proc .l h2{font-size:clamp(32px,3.6vw,46px);margin-bottom:20px}
+.proc .l p{color:#ecedde;max-width:32em;margin:0}
+.proc .r{background:#f6f7ee;padding:clamp(40px,6vw,88px) max(4vw,16px);display:grid;gap:26px;align-content:center}
+.step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:18px}
+.step i{width:44px;height:44px;border-radius:50%;background:var(--lime);border:2px solid #16170f;display:grid;place-items:center;font:800 20px "Inter Tight";font-style:normal}
+.step h3{font-size:clamp(22px,2.2vw,28px);margin:6px 0 4px}
+.step p{margin:0;color:var(--mut)}
+/* quote form */
+.quote{background:var(--olive2);color:#fff}
+.quote .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.quote h2{font-size:clamp(32px,3.6vw,46px);margin-bottom:16px}
+.quote .eye{color:var(--lime)}
+.quote p{color:#ecedde}
+form{background:#fff;color:var(--ink);border-radius:18px;padding:clamp(22px,3vw,34px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.full{grid-column:1/-1}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:90px;resize:vertical}
+.ok{grid-column:1/-1;margin:0;font-size:15px;color:var(--olive)}
+/* segments + footer */
+.segs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:36px}
+.seg{background:var(--cream);border-radius:14px;padding:24px;display:grid;gap:8px}
+.seg h3{font-size:20px}
+.seg p{margin:0;color:var(--mut);font-size:15px}
+footer{background:var(--olive);color:#fff}
+footer .cols{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:28px;padding-block:52px}
+footer h4{margin:0 0 12px;font:700 16px "Inter Tight"}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{text-decoration:none;color:#e9ead8}
+footer a:hover{color:var(--lime)}
+.legal{border-top:1px solid rgba(255,255,255,.2);padding-block:22px;font-size:13px;color:#dcdccb;text-align:center}
+.mbar{display:none}
+@media(max-width:1000px){.menu,.nav .btn,.top nav{display:none}.burger{display:block}.pests{grid-template-columns:repeat(4,minmax(0,1fr))}.specs{grid-template-columns:minmax(0,1fr)}.spec{grid-template-rows:none;grid-template-columns:200px minmax(0,1fr)}.segs{grid-template-columns:repeat(2,minmax(0,1fr))}footer .cols{grid-template-columns:1fr 1fr}
+.menu.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--olive2);padding:8px max(4vw,16px) 20px}.menu.open a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12)}}
+@media(max-width:760px){.hero .wrap,.guar,.rev,.proc,.quote .wrap{grid-template-columns:minmax(0,1fr)}.plans{grid-template-columns:minmax(0,1fr)}.hero .scene{max-width:440px;margin:0 auto}.guar .art{order:-1}}
+@media(max-width:600px){.pests{gap:10px}.pest b{font-size:13px}.spec{grid-template-columns:minmax(0,1fr);grid-template-rows:130px auto}form{grid-template-columns:minmax(0,1fr)}.segs{grid-template-columns:minmax(0,1fr)}.top nav,.top .pin span{display:none}
+.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;font:700 17px "Inter Tight"}.mbar a{min-height:56px;display:grid;place-items:center;text-decoration:none;background:#f1f1ec;color:var(--ink);border-top:1px solid var(--line)}.mbar a+a{background:var(--lime)}body{padding-bottom:56px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <div class="pin"><svg width="16" height="20" viewBox="0 0 16 20"><path d="M8 0a8 8 0 0 0-8 8c0 6 8 12 8 12s8-6 8-12a8 8 0 0 0-8-8z" fill="#9aa312"/><circle cx="8" cy="8" r="3" fill="#fff"/></svg><span>Atendemos sua região</span> <a class="chip" href="#orcamento">Consultar meu bairro</a></div>
+  <nav><a href="#segmentos">Para empresas</a><a href="#faq">Dúvidas</a><span>Ligue: <b class="tel-txt">(00) 00000-0000</b></span></nav>
+</div></div>
+
+<header class="nav"><div class="wrap" style="position:relative">
+  <a class="logo" href="#" aria-label="Foco Dedetizadora, início">
+    <svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="17" fill="none" stroke="#b8c21c" stroke-width="4"/><circle cx="23" cy="23" r="6" fill="#e4572e"/><path d="M23 0v12M23 34v12M0 23h12M34 23h12" stroke="#b8c21c" stroke-width="4"/></svg>
+    <span><b>FOCO</b><small>DEDETIZADORA</small></span>
+  </a>
+  <nav class="menu" id="menu"><a href="#pragas">Pragas</a><a href="#planos">Planos</a><a href="#especiais">Serviços</a><a href="#segmentos">Empresas</a><a href="#faq">Dúvidas</a></nav>
+  <a class="btn" href="#orcamento">Orçamento grátis</a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="30" height="22" viewBox="0 0 30 22"><path d="M0 2h30M0 11h30M0 20h30" stroke="currentColor" stroke-width="3"/></svg></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Firme contra <span class="rot" id="rot">baratas</span></h1>
+    <div class="sub">Proteção de verdade para casa, quintal e empresa</div>
+    <p class="lead">De escorpiões e cupins a ratos e mosquitos da dengue: escolha o plano que resolve a sua praga, com técnico treinado e retorno garantido.</p>
+    <div class="ctas"><a class="btn" href="#orcamento">Orçamento grátis</a><span class="or">OU</span><a class="btn ghost tel-link" href="#orcamento"><span class="tel-txt">(00) 00000-0000</span></a></div>
+    <div class="trust"><span><i>✓</i>Produtos registrados na Anvisa</span><span><i>✓</i>Visita sem compromisso</span><span><i>✓</i>Seguro para pets*</span></div>
+  </div>
+  <svg class="scene" viewBox="0 0 600 500" role="img" aria-label="Ilustração de técnico da Foco com pulverizador ao lado da van da empresa">
+    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#55583f"/><stop offset="1" stop-color="#3a3c29"/></linearGradient>
+    <linearGradient id="van" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9dbc8"/></linearGradient></defs>
+    <rect width="600" height="500" fill="url(#sky)" rx="24"/>
+    <path d="M40 330V200l140-90 140 90v130z" fill="#6c6f52"/><path d="M20 210l160-105 160 105" fill="none" stroke="#8a8d6c" stroke-width="18" stroke-linejoin="round"/>
+    <rect x="80" y="230" width="60" height="60" fill="#e8e9a0" opacity=".85"/><rect x="200" y="230" width="60" height="100" fill="#2c2e20"/>
+    <circle cx="520" cy="80" r="34" fill="#e8e9a0" opacity=".25"/>
+    <ellipse cx="300" cy="455" rx="300" ry="40" fill="#2a2c1d"/>
+    <g><rect x="250" y="250" width="320" height="170" rx="20" fill="url(#van)"/><path d="M470 250h60l40 70v20H470z" fill="#bfc1ad"/><path d="M480 262h45l30 55h-75z" fill="#3c4a52"/>
+    <rect x="250" y="365" width="320" height="22" fill="#5b5d48"/>
+    <circle cx="320" cy="420" r="30" fill="#1e1f15"/><circle cx="320" cy="420" r="12" fill="#9b9d88"/><circle cx="510" cy="420" r="30" fill="#1e1f15"/><circle cx="510" cy="420" r="12" fill="#9b9d88"/>
+    <circle cx="300" cy="310" r="22" fill="none" stroke="#b8c21c" stroke-width="6"/><circle cx="300" cy="310" r="8" fill="#e4572e"/>
+    <text x="332" y="322" font-family="Inter Tight" font-weight="800" font-size="36" fill="#3f4131">FOCO</text>
+    <text x="334" y="344" font-family="Inter" font-weight="600" font-size="11" letter-spacing="3" fill="#7a7c66">DEDETIZADORA</text></g>
+    <g><ellipse cx="160" cy="450" rx="70" ry="10" fill="#1d1f12"/>
+    <rect x="96" y="250" width="34" height="80" rx="12" fill="#e4572e"/><rect x="100" y="244" width="26" height="10" rx="4" fill="#b8431f"/>
+    <rect x="135" y="350" width="22" height="95" rx="8" fill="#2f311f"/><rect x="165" y="350" width="22" height="95" rx="8" fill="#3b3d2a"/>
+    <path d="M128 250q32-14 64 0v110h-64z" fill="#5b5d48"/><path d="M160 248v112" stroke="#4b4d3a" stroke-width="2"/>
+    <circle cx="160" cy="215" r="27" fill="#b9825d"/><path d="M132 210q28-34 58-2v-8q-30-28-58 0z" fill="#b8c21c"/><rect x="130" y="204" width="66" height="9" rx="4" fill="#9aa312"/>
+    <path d="M190 272l52 36" stroke="#5b5d48" stroke-width="18" stroke-linecap="round"/><circle cx="245" cy="310" r="9" fill="#b9825d"/>
+    <path d="M118 290q40 60 130 22" fill="none" stroke="#26271a" stroke-width="5"/><path d="M240 305l40 -14" stroke="#26271a" stroke-width="7" stroke-linecap="round"/>
+    <g fill="#e8e9a0" opacity=".7"><circle cx="292" cy="286" r="4"/><circle cx="304" cy="278" r="3"/><circle cx="300" cy="294" r="3"/><circle cx="314" cy="286" r="2.5"/></g>
+    <circle cx="150" cy="300" r="10" fill="none" stroke="#b8c21c" stroke-width="3"/><circle cx="150" cy="300" r="3" fill="#e4572e"/></g>
+  </svg>
+</div></section>
+
+<section class="band" id="pragas"><div class="wrap center">
+  <p class="eye">O que está te incomodando?</p>
+  <h2 class="h2">A Foco tem a solução para cada praga que aparece na sua casa</h2>
+  <div class="pests" id="pests"></div>
+  <a class="btn" href="#orcamento">Ver todas as pragas</a>
+</div></section>
+
+<section class="band" id="planos" style="padding-top:0"><div class="wrap">
+  <div class="center"><p class="eye">Pacotes com desconto</p>
+  <h2 class="h2">Escolha um plano pronto e acabe com as pragas antes que elas entrem</h2>
+  <p style="margin-top:16px"><a href="#orcamento">Consulte o preço para o seu endereço</a></p></div>
+  <div class="plans" id="plans"></div>
+  <p class="note">Planos e prazos podem variar conforme o imóvel.</p>
+  <div class="consult"><p class="eye">Não sabe qual serviço escolher?</p><h3>Fale com a gente e receba uma avaliação grátis</h3><a class="btn tel-link" href="#orcamento">Chamar a Foco</a></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap"><div class="guar">
+  <div class="txt">
+    <div class="hd"><svg width="70" height="80" viewBox="0 0 70 80" aria-hidden="true"><path d="M35 2l31 12v24c0 20-14 34-31 40C18 72 4 58 4 38V14z" fill="#b8c21c"/><path d="M20 40l11 11 20-22" fill="none" stroke="#3f4131" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div><h2>Todo serviço tem garantia de satisfação.</h2><em>É compromisso nosso.</em></div></div>
+    <p>Se a praga voltar dentro do prazo de garantia do seu serviço, a Foco retorna e refaz a aplicação sem custo. O prazo vem escrito no seu certificado.</p>
+    <a class="btn" href="#orcamento">Orçamento grátis</a>
+  </div>
+  <div class="art"><svg viewBox="0 0 300 240" width="100%" style="max-width:360px" aria-hidden="true"><rect x="40" y="20" width="220" height="200" rx="12" fill="#f4f5e4"/><rect x="40" y="20" width="220" height="44" rx="12" fill="#b8c21c"/><rect x="40" y="50" width="220" height="14" fill="#b8c21c"/><text x="150" y="49" text-anchor="middle" font-family="Inter Tight" font-weight="800" font-size="18" fill="#3f4131">CERTIFICADO</text><g fill="#c9cab5"><rect x="70" y="86" width="160" height="10" rx="5"/><rect x="70" y="108" width="130" height="10" rx="5"/><rect x="70" y="130" width="150" height="10" rx="5"/></g><circle cx="200" cy="180" r="26" fill="#e4572e"/><path d="M188 180l8 8 16-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><rect x="70" y="176" width="80" height="8" rx="4" fill="#5b5d48"/></svg></div>
+</div></div></section>
+
+<section class="band" id="especiais" style="padding-top:0"><div class="wrap">
+  <div class="center"><p class="eye">Avulsos ou junto com qualquer plano</p><h2 class="h2">Serviços especiais</h2></div>
+  <div class="specs" id="specs"></div>
+</div></section>
+
+<section class="rev">
+  <div class="l"><p class="eye">Quem contrata, recomenda</p><h2>Avaliações da Foco</h2><p>Veja o que nossos clientes dizem no Google e conte como foi o seu atendimento.</p><a class="btn" id="gmaps" href="#orcamento">Ver avaliações no Google</a></div>
+  <div class="r"><div class="stars" aria-hidden="true">★★★★★</div><h3>Já foi atendido pela Foco? Sua avaliação ajuda outras famílias a escolher.</h3>
+  <ol><li>Abra nossa página no Google.</li><li>Toque em “Escrever avaliação”.</li><li>Conte qual praga resolvemos e como foi o técnico.</li></ol></div>
+</section>
+
+<section class="band" id="faq"><div class="wrap">
+  <h2 class="h2 center">Perguntas frequentes</h2>
+  <div class="faq" id="faqs"></div>
+</div></section>
+
+<section class="proc">
+  <div class="l"><p class="eye">Como trabalhamos</p><h2>Acabe com a praga em três passos simples</h2><p>A Foco protege famílias e empresas com um método próprio: entender a origem do problema, tratar no ponto certo e deixar uma barreira que dura. Simples assim.</p></div>
+  <div class="r" id="steps"></div>
+</section>
+
+<section class="band" id="segmentos"><div class="wrap center">
+  <p class="eye">Para cada tipo de imóvel</p><h2 class="h2">Residências, condomínios e empresas</h2>
+  <div class="segs" id="segs" style="text-align:left"></div>
+</div></section>
+
+<section class="band quote" id="orcamento"><div class="wrap">
+  <div><p class="eye">Orçamento grátis</p><h2>Conte o que está acontecendo e responderemos rápido</h2><p>Preencha os dados ao lado. O botão monta a mensagem pronta para você enviar no nosso WhatsApp.</p><p>Prefere ligar? <b class="tel-txt">(00) 00000-0000</b></p></div>
+  <form id="f" novalidate>
+    <label>Nome<input id="q-nome" autocomplete="name" placeholder="Maria Souza"></label>
+    <label>Telefone<input id="q-tel" type="tel" autocomplete="tel" placeholder="(11) 98765-4321"></label>
+    <label>Bairro ou CEP<input id="q-bairro" placeholder="Centro"></label>
+    <label>Tipo de imóvel<select id="q-imovel"><option>Casa</option><option>Apartamento</option><option>Condomínio</option><option>Comércio / empresa</option></select></label>
+    <label class="full">Qual praga?<select id="q-praga"></select></label>
+    <label class="full">Detalhes (opcional)<textarea id="q-obs" placeholder="Ex.: baratas na cozinha há duas semanas"></textarea></label>
+    <a class="btn full" id="send" href="#orcamento">Enviar pelo WhatsApp</a>
+    <p class="ok" id="ok" aria-live="polite"></p>
+  </form>
+</div></section>
+
+<footer>
+  <div class="wrap cols">
+    <div><a class="logo" href="#"><svg width="40" height="40" viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="17" fill="none" stroke="#b8c21c" stroke-width="4"/><circle cx="23" cy="23" r="6" fill="#e4572e"/><path d="M23 0v12M23 34v12M0 23h12M34 23h12" stroke="#b8c21c" stroke-width="4"/></svg><span><b>FOCO</b><small>DEDETIZADORA</small></span></a><p style="margin:18px 0"><a class="btn tel-link" href="#orcamento">Ligue agora</a></p></div>
+    <div><h4>Serviços</h4><ul><li><a href="#pragas">Dedetização</a></li><li><a href="#pragas">Descupinização</a></li><li><a href="#pragas">Desratização</a></li><li><a href="#especiais">Limpeza de caixa d'água</a></li></ul></div>
+    <div><h4>A Foco</h4><ul><li><a href="#planos">Planos</a></li><li><a href="#faq">Perguntas frequentes</a></li><li><a href="#segmentos">Para empresas</a></li><li><a href="#orcamento">Orçamento</a></li></ul></div>
+    <div><h4>Contato</h4><ul><li class="tel-txt">(00) 00000-0000</li><li id="end-txt">Endereço da empresa</li><li><a href="#orcamento">WhatsApp</a></li></ul></div>
+  </div>
+  <div class="legal">© <span id="ano"></span> Foco Dedetizadora. Todos os direitos reservados. · *Siga sempre as orientações do técnico sobre o tempo de afastamento.<br>Telefone e endereço desta versão são provisórios.</div>
+</footer>
+
+<div class="mbar"><a class="tel-link" href="#orcamento">Ligar agora</a><a href="#orcamento">Orçamento grátis</a></div>
+
+<script>
+{
+// Preencha com os dados reais da empresa: telefone só com números, com DDD (ex.: "11987654321").
+const CONTATO = { telefone: "", telefoneTexto: "(00) 00000-0000", whatsapp: "", endereco: "Endereço da empresa", google: "" };
+
+const pests = [
+  ["Baratas", '<ellipse cx="50" cy="55" rx="22" ry="34" fill="#a0522d"/><ellipse cx="50" cy="28" rx="13" ry="10" fill="#6b3a1e"/><path d="M50 30v58" stroke="#6b3a1e" stroke-width="2"/><path d="M28 45l-16-8M28 60l-18 2M30 75l-14 12M72 45l16-8M72 60l18 2M70 75l14 12M44 20l-14-16M56 20l14-16" stroke="#e8e9a0" stroke-width="3" stroke-linecap="round" fill="none"/>'],
+  ["Escorpiões", '<path d="M50 80q-18-4-14-26q4-16 14-18q10 2 14 18q4 22-14 26z" fill="#d9a441"/><path d="M50 38q0-20 18-26q14 0 12 14q-2 8-10 6" fill="none" stroke="#d9a441" stroke-width="8" stroke-linecap="round"/><path d="M70 30l8 4" stroke="#e4572e" stroke-width="4"/><path d="M38 64l-22 8M38 56l-24-4M62 64l22 8M62 56l24-4" stroke="#e8e9a0" stroke-width="3" stroke-linecap="round"/><path d="M38 46q-18-6-24 6M62 46q18-6 24 6" stroke="#d9a441" stroke-width="5" fill="none" stroke-linecap="round"/>'],
+  ["Cupins", '<ellipse cx="50" cy="64" rx="16" ry="24" fill="#f0e3c0"/><ellipse cx="50" cy="34" rx="12" ry="11" fill="#c98a3a"/><path d="M44 26l-8-10M56 26l8-10" stroke="#c98a3a" stroke-width="3"/><path d="M34 56l-16-6M34 66l-18 2M34 76l-14 10M66 56l16-6M66 66l18 2M66 76l14 10" stroke="#e8e9a0" stroke-width="3" stroke-linecap="round"/>'],
+  ["Ratos", '<ellipse cx="52" cy="60" rx="30" ry="20" fill="#9b9182"/><circle cx="28" cy="50" r="14" fill="#9b9182"/><circle cx="26" cy="38" r="8" fill="#c9a9a0"/><circle cx="22" cy="49" r="2.5" fill="#16170f"/><circle cx="15" cy="54" r="2.5" fill="#e4572e"/><path d="M80 66q16 6 12 22" stroke="#c9a9a0" stroke-width="4" fill="none" stroke-linecap="round"/>'],
+  ["Mosquitos", '<ellipse cx="50" cy="56" rx="7" ry="26" fill="#3a3a30"/><circle cx="50" cy="28" r="7" fill="#3a3a30"/><path d="M50 22l0-16" stroke="#3a3a30" stroke-width="2"/><ellipse cx="34" cy="44" rx="16" ry="7" fill="#e8e9a0" opacity=".7" transform="rotate(-25 34 44)"/><ellipse cx="66" cy="44" rx="16" ry="7" fill="#e8e9a0" opacity=".7" transform="rotate(25 66 44)"/><path d="M44 60l-20 24M56 60l20 24M44 50l-24 4M56 50l24 4" stroke="#e8e9a0" stroke-width="2"/><g fill="#fff"><circle cx="50" cy="50" r="2"/><circle cx="50" cy="62" r="2"/><circle cx="50" cy="74" r="2"/></g>'],
+  ["Formigas", '<circle cx="50" cy="26" r="9" fill="#b33a1e"/><circle cx="50" cy="46" r="8" fill="#b33a1e"/><ellipse cx="50" cy="72" rx="13" ry="16" fill="#b33a1e"/><path d="M42 44l-20-8M42 50l-20 8M42 56l-16 16M58 44l20-8M58 50l20 8M58 56l16 16M45 18l-8-12M55 18l8-12" stroke="#e8e9a0" stroke-width="3" stroke-linecap="round"/>'],
+  ["Aranhas", '<circle cx="50" cy="40" r="10" fill="#2a2a22"/><ellipse cx="50" cy="64" rx="16" ry="18" fill="#2a2a22"/><path d="M40 40q-20-16-30-2M40 46q-24-4-34 12M40 52q-20 10-26 30M60 40q20-16 30-2M60 46q24-4 34 12M60 52q20 10 26 30" stroke="#e8e9a0" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M50 82v14" stroke="#e8e9a0" stroke-width="1.5"/>'],
+  ["Pulgas e carrapatos", '<ellipse cx="50" cy="56" rx="24" ry="28" fill="#7a3b26"/><circle cx="50" cy="26" r="8" fill="#4a2416"/><path d="M28 46l-16-10M28 58l-18 2M30 70l-14 12M72 46l16-10M72 58l18 2M70 70l14 12" stroke="#e8e9a0" stroke-width="3" stroke-linecap="round"/><ellipse cx="50" cy="52" rx="10" ry="12" fill="#a65a3a"/>']
+];
+
+const plans = [
+  {tag:"Essencial", nome:"Barreira Foco", dur:"Aplicação trimestral", it:["Baratas","Formigas","Aranhas"]},
+  {tag:"Mais procurado", nome:"Casa Protegida", dur:"Plano de 12 meses", it:["Baratas","Formigas","Aranhas","Escorpiões","Ratos","Pulgas"]},
+  {tag:"Proteção total", nome:"Casa e Quintal Completo", dur:"Plano de 12 meses", it:["Todas as anteriores","Cupins","Mosquitos","Caixa d'água"]}
+];
+
+const specs = [
+  {k:"Menor odor", t:"Tratamento em gel", d:"Ideal para cozinhas, apartamentos e quem não pode sair de casa. Aplicação pontual, sem cheiro forte.", l:"Saiba mais", svg:'<rect x="34" y="20" width="32" height="70" rx="8" fill="#5b5d48"/><rect x="42" y="8" width="16" height="16" rx="3" fill="#b8c21c"/><circle cx="74" cy="84" r="6" fill="#b8c21c"/><circle cx="88" cy="78" r="4" fill="#b8c21c"/>'},
+  {k:"Uma vez só", t:"Aplicação para eventos", d:"Festa, churrasco ou casamento no quintal? Aplicamos antes dos convidados chegarem.", l:"Agendar data", svg:'<path d="M20 90L50 20l30 70z" fill="#e4572e"/><path d="M30 66h40M38 48h24" stroke="#f4f5e4" stroke-width="5"/><circle cx="50" cy="16" r="6" fill="#b8c21c"/>'},
+  {k:"Água limpa", t:"Limpeza de caixa d'água", d:"Lavagem e higienização do reservatório, com certificado para o condomínio ou a vigilância sanitária.", l:"Ver detalhes", svg:'<path d="M22 40h56l-6 50H28z" fill="#5b5d48"/><ellipse cx="50" cy="40" rx="28" ry="8" fill="#7a7c66"/><path d="M50 8q14 18 0 26q-14-8 0-26z" fill="#4fa3c6"/>'}
+];
+
+const faqs = [
+  ["Preciso sair de casa durante a dedetização?", "Depende do produto. No tratamento em gel você pode ficar normalmente. Na pulverização, o técnico informa no dia quanto tempo o ambiente deve ficar fechado antes de você voltar."],
+  ["O serviço é seguro para crianças e animais?", "Usamos produtos registrados na Anvisa e aplicados por técnico treinado. Pets e crianças devem ficar fora do ambiente durante a aplicação e pelo tempo indicado pelo técnico."],
+  ["Quanto custa uma dedetização?", "O valor depende do tamanho do imóvel, da praga e do plano escolhido. A visita de avaliação é grátis e o orçamento sai na hora."],
+  ["Em quanto tempo a praga desaparece?", "Na maioria dos casos você nota a redução nos primeiros dias. Algumas pragas, como cupins, pedem mais de uma etapa; o técnico explica o plano completo."],
+  ["O que acontece se a praga voltar?", "Se voltar dentro do prazo de garantia do serviço, a Foco retorna e refaz a aplicação sem custo."],
+  ["Vocês atendem condomínios e empresas?", "Sim. Emitimos certificado de execução de serviço para apresentar à vigilância sanitária, ao síndico ou à fiscalização."]
+];
+
+const steps = [
+  ["Identificamos a praga", "Nosso técnico descobre qual é a praga e de onde ela está vindo."],
+  ["Avaliamos o imóvel", "Mapeamos os pontos de risco: ralos, frestas, telhado, jardim e áreas úmidas."],
+  ["Tratamos e protegemos", "Aplicamos o produto certo no ponto certo para você voltar a usar sua casa em paz."]
+];
+
+const segs = [
+  ["Casas", "Proteção por dentro e por fora, do ralo ao quintal."],
+  ["Apartamentos", "Tratamento em gel, sem precisar sair de casa."],
+  ["Condomínios", "Áreas comuns, garagens e caixas d'água com certificado."],
+  ["Comércios e empresas", "Restaurantes, lojas e escritórios dentro das normas sanitárias."]
+];
+
+const $ = s => document.querySelector(s);
+const tile = (n, svg) => `<a class="pest" href="#orcamento" data-p="${n}"><svg viewBox="0 0 100 100" aria-hidden="true">${svg}</svg><b>${n}</b></a>`;
+$("#pests").innerHTML = pests.map(p => tile(p[0], p[1])).join("");
+const reticle = '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 0v5M10 15v5M0 10h5M15 10h5" stroke="currentColor" stroke-width="2"/></svg>';
+$("#plans").innerHTML = plans.map(p => `<div class="plan"><div class="tag">${reticle}${p.tag}</div><div class="body"><h3>${p.nome}</h3><span class="dur">${p.dur}</span><span class="g">Garantia de satisfação</span><div class="pills">${p.it.map(i => `<span>${i}</span>`).join("")}</div><a class="more" href="#orcamento" data-plan="${p.nome}">Quero este plano</a></div></div>`).join("");
+$("#specs").innerHTML = specs.map(s => `<div class="spec"><div class="pic"><svg viewBox="0 0 100 100" width="110" height="110" aria-hidden="true">${s.svg}</svg></div><div class="in"><span class="k">${s.k}</span><h3>${s.t}</h3><p>${s.d}</p><a href="#orcamento">${s.l}</a></div></div>`).join("");
+$("#faqs").innerHTML = faqs.map((f, i) => `<details${i ? "" : " open"}><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
+$("#steps").innerHTML = steps.map((s, i) => `<div class="step"><i>${i + 1}</i><div><h3>${s[0]}</h3><p>${s[1]}</p></div></div>`).join("") + '<div style="padding-left:62px"><a class="btn" href="#orcamento">Orçamento grátis</a></div>';
+$("#segs").innerHTML = segs.map(s => `<div class="seg"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
+$("#q-praga").innerHTML = pests.map(p => `<option>${p[0]}</option>`).join("") + "<option>Não sei / outra</option>";
+$("#ano").textContent = new Date().getFullYear();
+
+// contato
+document.querySelectorAll(".tel-txt").forEach(e => e.textContent = CONTATO.telefoneTexto);
+$("#end-txt").textContent = CONTATO.endereco;
+if (CONTATO.telefone) document.querySelectorAll(".tel-link").forEach(a => a.href = "tel:+55" + CONTATO.telefone);
+if (CONTATO.google) $("#gmaps").href = CONTATO.google;
+
+// palavra que gira no título
+const words = ["baratas", "escorpiões", "cupins", "ratos", "mosquitos", "formigas"];
+const rot = $("#rot"); let w = 0;
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(() => { w = (w + 1) % words.length; rot.textContent = words[w]; }, 2200);
+
+// menu no celular
+const burger = $("#burger"), menu = $("#menu");
+burger.addEventListener("click", () => { const o = menu.classList.toggle("open"); burger.setAttribute("aria-expanded", o); });
+menu.addEventListener("click", e => { if (e.target.closest("a")) { menu.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); } });
+
+// pré-seleciona a praga ou o plano clicado
+const obs = $("#q-obs"), praga = $("#q-praga");
+document.addEventListener("click", e => {
+  const p = e.target.closest("[data-p]"); if (p) praga.value = p.dataset.p;
+  const pl = e.target.closest("[data-plan]"); if (pl && !obs.value) obs.value = "Tenho interesse no plano " + pl.dataset.plan + ".";
+  updateLink();
+});
+
+// formulário → mensagem de WhatsApp
+const send = $("#send"), ok = $("#ok");
+function msg() {
+  const v = id => $(id).value.trim();
+  return `Olá, Foco! Quero um orçamento.\nNome: ${v("#q-nome")}\nTelefone: ${v("#q-tel")}\nBairro/CEP: ${v("#q-bairro")}\nImóvel: ${v("#q-imovel")}\nPraga: ${v("#q-praga")}` + (v("#q-obs") ? `\nDetalhes: ${v("#q-obs")}` : "");
+}
+function updateLink() { if (CONTATO.whatsapp) { send.href = "https://wa.me/55" + CONTATO.whatsapp + "?text=" + encodeURIComponent(msg()); send.target = "_blank"; send.rel = "noopener"; } }
+$("#f").addEventListener("input", updateLink);
+$("#f").addEventListener("submit", e => e.preventDefault());
+send.addEventListener("click", e => {
+  if (!$("#q-nome").value.trim() || !$("#q-tel").value.trim()) { e.preventDefault(); ok.textContent = "Preencha nome e telefone para continuar."; return; }
+  if (!CONTATO.whatsapp) { e.preventDefault(); ok.textContent = "O número de WhatsApp da empresa ainda não foi configurado."; return; }
+  ok.textContent = "Abrindo o WhatsApp com sua mensagem pronta.";
+});
+updateLink();
+}
+</script>
+</body>
+</html>
